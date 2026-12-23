@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "category": "equipment",
+  "target": "scabbards:scabbard",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "scabbards:scabbard"
+  }
+}

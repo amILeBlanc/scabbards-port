@@ -1,0 +1,28 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:special",
+        "base": "scabbards:item/weapon_holster",
+        "model": {
+          "type": "scabbards:sheathed_item"
+        }
+      },
+      {
+        "type": "minecraft:model",
+        "model": "scabbards:item/weapon_holster",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -2917095
+          },
+          {
+            "type": "minecraft:constant",
+            "value": -1
+          }
+        ]
+      }
+    ]
+  }
+}

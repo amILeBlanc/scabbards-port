@@ -1,0 +1,9 @@
+{
+  "item.scabbards.scabbard": "Schwertscheide",
+  "item.scabbards.weapon_holster": "Waffenhalter",
+  "key.scabbards.scabbard_key": "Schwert ziehen/einstecken",
+  "tooltip.scabbards.stored_sword": "Gespeichertes Schwert:",
+  "key.category.scabbards.scabbards": "Nimbu's: Scabbards",
+  "trinkets.slot.legs.scabbard": "Hip Scabbard",
+  "trinkets.slot.chest.scabbard": "Schwertscheide"
+}

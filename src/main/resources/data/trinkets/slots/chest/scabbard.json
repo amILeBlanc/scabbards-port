@@ -1,0 +1,8 @@
+{
+  "icon": "scabbards:container/slots/scabbard",
+  "order": 0,
+  "validator_predicates": [
+    "trinkets:tag"
+  ],
+  "amount": 2
+}

@@ -1,0 +1,10 @@
+{
+  "item.scabbards.scabbard": "Scabbard",
+  "item.scabbards.weapon_holster": "Weapon Holster",
+  "item.scabbards.hip_scabbard": "Hip Scabbard",
+  "key.scabbards.scabbard_key": "Draw/Sheath Sword",
+  "tooltip.scabbards.stored_sword": "Stored Sword:",
+  "key.category.scabbards.scabbards": "Nimbu's: Scabbards",
+  "trinkets.slot.legs.scabbard": "Hip Scabbard",
+  "trinkets.slot.chest.scabbard": "Scabbard"
+}

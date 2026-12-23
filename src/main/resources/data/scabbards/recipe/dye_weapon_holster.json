@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "category": "equipment",
+  "target": "scabbards:weapon_holster",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "scabbards:weapon_holster"
+  }
+}
